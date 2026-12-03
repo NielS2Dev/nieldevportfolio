@@ -1,0 +1,236 @@
+@charset "UTF-8";
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+/* Minha configuração geral */
+:root {
+  --fundo: #080620;
+  --roxo: #7c3aed;
+  --roxo-claro: #a78bfa;
+  --card: rgba(18, 14, 48, 0.75);
+  --texto: #e5e7eb;
+  --texto-fraco: #a9a5c9;
+  --borda: #3b2a7a;
+
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#fundo{
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image: linear-gradient(rgba(8, 6, 32, 0.55), rgba(8, 6, 32, 0.90)), url("../icon/fundo-cadastro.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#conteudo{
+    max-width:  1600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+#inicio{
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 50px;
+    align-items: center;
+    scroll-margin-top: 100px;
+}
+
+#perfil {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.foto-moldura{
+    flex-shrink: 0;
+    width: 280px;
+    height: 280px;
+    border-radius: 50px;
+    border: 6px solid var(--roxo);
+    box-shadow: 0px 0px 40px rgba(100, 50, 200, 0.6);
+    overflow: hidden;
+}
+
+.foto{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ola {
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: var(--roxo-claro);
+}
+
+/* Fazer possíveis alterações no tamanho da font-size do meu "nome" */
+.nome {
+    font-size: 2rem;
+    font-weight: bolder;
+    line-height: 1.0;
+}
+
+.nome span {
+    color: var(--roxo);
+}
+
+.nome .codigo{
+    font-size: 2.5rem;
+    color: var(--roxo-claro);
+    margin-left: 15px;
+}
+
+.cargo{
+    margin-top: 10px;
+    font-size: 1.15rem;
+    color: var(--roxo-claro);
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.descricao {
+    margin-top: 14px;
+    color: var(--texto-fraco);
+    font-size: 1.05rem;
+    max-width: 600px;
+}
+
+.redes {
+    display: flex;
+    gap: 14px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+}
+
+.botao-rede {
+    padding: 10px 22px;
+    border: 1px solid var(--borda);
+    border-radius: 30px;
+    background: rgba(18, 12, 48, 0.6);
+    transition: 0.3s;
+}
+
+.botao-rede:hover{
+    border-color: var(--roxo-claro);
+    box-shadow:
+    0px 0px 12px var(--roxo);
+}
+
+#video-apresentacao{
+    border: 5px solid  red;
+    padding: 16px;
+    border: 2px solid var(--roxo);
+    border-radius: 22px;
+    background: var(--card);
+    box-shadow: 0px 0px 30px rgba(120, 60, 230, 1.35);
+}
+
+.video-topo {
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.video {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 12px;
+    background: #000;
+    display: block;
+}
+
+
+body{
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+    line-height: 1.5;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+#cabecalho{
+    max-width: 1600px;
+    margin: 15px auto 0;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid var(--roxo);
+    border-radius: 15px;
+    background: var(--card);
+    backdrop-filter: blur(10px);
+    position: sticky;
+
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bolder;
+    transition: filter 0.3s ease, transform 0.2s ease;
+}
+
+.logo span{
+    color: var(--roxo-claro);
+}
+
+.logo:hover{
+    filter: drop-shadow(2px 2px 2px rgba(206, 58, 8, 0.658));
+    transform: scale(1.06);
+}
+
+
+/* Ter que alterar possívelmente no futuro pois está quebrando a parte de cima quando diminuio muito o tamanho da tela os blocos home, projetos, sobre e principalmente o contato */
+.meu-link{
+    padding: 5px 5px;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.meu-link:hover{
+    color: var(--roxo-claro);
+    background-color: rgba(120, 58, 230, 0.25);
+    box-shadow: 0px 0px 15px var(--roxo);
+}
+
+
+#tema {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.tema-chave {
+    width: 50px;
+    height: 28px;
+    background-color: var(--roxo);
+    border-radius: 20px;
+    padding: 3px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.tema-bolinha {
+    width: 22px;
+    height: 22px;
+    background: #ffff;
+    border-radius: 50%;
+}
+

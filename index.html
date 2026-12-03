@@ -1,43 +1,73 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Niel Portfólio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="icon/favicon.ico" type="image/x-icon">
 </head>
-
 <body>
-    <div id="fundo"></div>
-
     <header id="cabecalho">
-        <a href="" id="inicio">Vou por a logo e fazer os botoes iniciais</a>
+        <a href="#inicio" class="logo">🎮 Meu <span>Portfólio</span></a>
 
         <nav id="menu">
-            <a href="" id="inicio">Início</a>
-            <a href="" id="projetos">Meus Projetos</a>
-            <a href="" id="sobre">Sobre Mim</a>
-            <a href="" id="contato">Meus contatos</a>
+            <a href="" class="meu-link-ativo">🏠 Home</a>
+            <a href="" class="meu-link">📁 Projetos</a>
+            <a href="" class="meu-link">👤 Sobre</a>
+            <a href="" class="meu-link">✉️ Contato</a>
         </nav>
 
         <div id="tema">
-            <span class="tema-sol"></span>
-        <div class="tema-chave">
-            <div class="tema-bolinha"></div>
+            <span>☀️</span>
+            <div class="tema-chave">
+                <div class="tema-bolinha"></div>
+            </div>
         </div>
-
-        </div>
-
     </header>
 
 
-    <main id="conteudo"></main>
+    <div id="fundo"></div>
 
+    <main id="conteudo">
+        
+        <section id="inicio">
 
+            <div id="perfil">
+                <div class="foto-moldura">
+                    <img src="./icon/animeperfil2.jpg" alt="Foto do Antoniel da Silva" class="foto">
+                </div>
 
+                <div class="perfil-texto">
+                    <p class="ola">Olá, eu sou</p>
+                    <h1 class="nome">Antoniel <span>Silva</span> <span class="codigo">&lt;/&gt</span> </h1>
+                    <p class="cargo">Desenvolvedor em Formação | Apaixonado por Tecnologia</p>
+                    <p class="descricao">
+                        Sou um estudante de Ciências da computação, com interesse em conseguir oportunidades na área, no entanto ainda estou no processo constante de estudos e esforços diário.
+                    </p>
 
+                    <!-- Ainda vou por o icon do github aqui -->
+                    <!-- Salvando meu link do LinkeIN
+                    https://www.linkedin.com/in/antonieldasilva2026/ -->
+                    <div class="redes">
+                        <a href="" class="botao-rede">✉️ Email</a>
+                        <a href="" class="botao-rede">⛬ GitHub</a>
+                        <a href="" class="botao-rede">💼 LinkeIN</a>
+                        <a href="" class="botao-rede">▶️ YouTube</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="video-apresentacao">
+                <p class="video-topo">Video de Apresentação</p>
+                    <iframe id="video" src="https://www.youtube.com/embed/sfiHbvM1Zuk?si=Qj9Nmw2Kx2FplNRQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </video>
+            </div>
 
-    <footer></footer>
+        </section>
+
+    </main>
+
 
 
 </body>
