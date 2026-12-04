@@ -300,6 +300,102 @@ a{
     color: var(--texto-fraco);
 }
 
+#projetos, #mais-projetos{
+    padding: 26px;
+    border: 1px solid var(--borda);
+    border-radius: 22px;
+    background: var(--card);
+    backdrop-filter: blur(10px);
+    scroll-margin-top: 100px;
+}
+
+.projetos-topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.botao-todos{
+    padding: 10px 22px;
+    border: 1px solid var(--roxo);
+    border-radius: 30px;
+    color: var(--roxo-claro);
+    transition: transform 0.3s ease, background-color 0.2s ease;
+}
+
+.botao-todos:hover{
+    background-color: rgba(120, 60, 240, 0.25);
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.lista-projetos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.lista-projetos.grade-4{
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.card-projeto{
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+    background: rgba(10, 10, 35, 0.8);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.card-projeto:hover{
+    transform: translateY(-6px);
+    border-color: var(--roxo-claro);
+    box-shadow: 0px 8px 25px rgba(130, 60, 240, 0.4);
+}
+
+.card-imagem{
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-corpo{
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-titulo{
+    font-size: 1.15rem;
+}
+
+.card-texto{
+    margin-top: 6px;
+    font-size: 0.9rem;
+    color: var(--texto-fraco);
+}
+
+.tags{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 14px;
+}
+
+.tags li{
+    padding: 4px 14px;
+    font-size: 0.75rem;
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    background: rgba(130, 60, 240, 0.15);
+}
 
 
 footer{
@@ -360,13 +456,13 @@ footer nav a:hover{
 /* Aqui vai servir para quando a tela ficar menor que 1150px vamos fazer uma quebra no meu #inicio */
 
 
-@media (max-width: 1151px){
-    #inicio{
+@media (max-width: 1150px){
+    #inicio, #inferior{
         grid-template-columns: 1fr;
     }
 
-    #inferior{
-        grid-template-columns: 1fr;
+    .lista-projetos, .lista-projetos.grade-4{
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
@@ -378,12 +474,6 @@ footer nav a:hover{
     
     #cabecalho{
         position: static;
-        flex-wrap: wrap;
-        gap: 15px;
-        justify-content: center;
-    }
-
-    #cabecalho {
         flex-wrap: wrap;
         gap: 15px;
         justify-content: center;
@@ -432,8 +522,19 @@ footer nav a:hover{
         margin-left: 8px;
     }
 
-    #formacoes, #projetos{
+    #formacoes, #projetos, #maisprojetos{
         padding: 20px;
+    }
+    
+    .projetos-topo{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+
+    .lista-projetos, .lista-projetos.grade-4{
+        grid-template-columns: 1fr;
     }
 }
 
