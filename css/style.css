@@ -300,6 +300,62 @@ a{
     color: var(--texto-fraco);
 }
 
+
+
+footer{
+    max-width: 1600px;
+    margin: 0 auto 30px;
+    padding: 24px 30px;
+    border: 1px solid var(--roxo);
+    border-radius: 22px;
+    background: var(--card);
+    backdrop-filter: blur(10px);
+    scroll-margin-top: 100px;
+}
+
+
+footer > div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer strong{
+    font-size: 1.4rem;
+}
+
+footer strong span{
+    color: var(--roxo-claro);
+}
+
+footer p{
+    margin-top: 6px;
+    font-size: 0.9rem;
+    color: var(--texto-fraco);
+}
+
+footer nav{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+footer nav a{
+    padding: 10px 20px;
+    border: 1px solid var(--borda);
+    border-radius: 30px;
+    background: rgba(20, 10, 50, 0.6);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+footer nav a:hover{
+    border-color: var(--roxo-claro);
+    box-shadow: 00px 0px 12px var(--roxo);
+}
+
 /* minhas anotações */
 /* Aqui vai servir para quando a tela ficar menor que 1150px vamos fazer uma quebra no meu #inicio */
 
@@ -342,6 +398,11 @@ a{
 
     #conteudo {
         padding: 20px;
+    }
+
+    footer > div, footer nav{
+        justify-content: center;
+        text-align: center;
     }
 }
 
