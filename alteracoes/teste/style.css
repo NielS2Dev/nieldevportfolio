@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #151515;
+    color: white;
+    padding: 30px;
+}
+
+h1 {
+    margin-bottom: 10px;
+    color: #ff416c;
+}
+
+.descricao {
+    margin-bottom: 30px;
+    color: #aaa;
+}
+
+.laboratorio {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.experimento {
+    flex: 1 1 300px;
+    min-width: 0;
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.experimento h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #ff416c;
+}
+
+.caixa {
+    display: flex;
+
+    /* ALTERE AS PROPRIEDADES AQUI */
+
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: stretch;
+    flex-wrap: nowrap;
+    align-content: stretch;
+    gap: 10px;
+
+    min-height: 180px;
+    padding: 15px;
+    border: 2px dashed #777;
+    border-radius: 8px;
+    background: #181818;
+}
+
+.item {
+    width: 55px;
+    height: 55px;
+    background: #ff416c;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: bold;
+}
+
+/* EXPERIMENTO DE FLEX GROW */
+
+.crescimento .item {
+    flex-grow: 1;
+}
+
+.crescimento .item:nth-child(2) {
+    flex-grow: 2;
+}
+
+/* EXPERIMENTO DE ALIGN SELF */
+
+.personalizado .item:nth-child(2) {
+    align-self: flex-end;
+}
+
+/* EXPERIMENTO DE ORDER */
+
+.ordem .item:nth-child(1) {
+    order: 3;
+}
+
+.ordem .item:nth-child(2) {
+    order: 1;
+}
+
+.ordem .item:nth-child(3) {
+    order: 2;
+}
+
+/* EXPERIMENTO DE FLEX BASIS */
+
+.basis .item:nth-child(1) {
+    flex-basis: 100px;
+}
+
+.basis .item:nth-child(2) {
+    flex-basis: 150px;
+}
+
+.basis .item:nth-child(3) {
+    flex-basis: 70px;
+}
