@@ -1,0 +1,269 @@
+:root{
+    --fundo: #090C13;
+    --vidro: rgba(13, 17, 27, .82);
+    --texto: #F2F4F8;
+    --suave: #A6B0C0;
+    --cor: #FFB454;
+    --borda: rgba(255, 255, 255, .12);
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+    font-size: 15px;
+}
+
+body{
+    background-color: var(--fundo);
+    color: var(--texto);
+    font-family: "Sora", system-ui ,sans-serif;
+    line-height: 1.65;
+    /* overflow: hidden; isso aqui irá travar a rolagem */
+    overflow-x: hidden;
+}
+
+a{
+    /* Vou por inherit aqui apenas para herdar a cor do texto */
+    color: inherit;
+}
+
+a.quadrado{
+    display: block;
+}
+
+
+#progresso{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 100%;
+    background-color: var(--cor);
+    transform-origin: left;
+    transform: scaleX(0);
+    z-index: 30;
+    box-sizing: 0 0 14px var(--cor);
+}
+
+header{
+    position: fixed;
+    top: 14px;
+    left: 50%;
+    translate: -50% 0;
+    z-index: 20;
+    display: flex;
+    gap: 1.6rem;
+    background: var(--vidro);
+    backdrop-filter: blur(14px);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    transition: transform .35s;
+    white-space: nowrap;
+    padding: 0.65rem 1.6rem;
+}
+
+header.escondido{
+    /* uma regra que utilizarei mais para frente no JavaScript muito provavelmente se eu lembrar xD */
+    transform: scaleY(-140px);
+}
+
+header a{
+    text-decoration: none;
+    font-size: 0.9rem;
+    color: var(--suave);
+}
+
+header a:hover{
+    color: var(--cor);
+}
+
+main{
+    position: relative;
+    z-index: 2;
+}
+
+.cena{
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 4rem;
+    max-width: 1980px;
+    margin: auto;
+    padding: 5rem 3rem;
+}
+
+.card{
+    background: var(--vidro);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--borda);
+    border-radius: 24px;
+    padding: 2.6rem;
+    box-shadow: 0px 30px 60px #0010;
+    transition: border-color 0.3s ease;
+}
+
+.card:hover{
+    border-color: var(--cor);
+}
+
+h1{
+    font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+}
+
+h2{
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+    line-height: 1.15;
+    margin-bottom: 0.8rem;
+
+}
+
+.card p{
+    color: var(--suave);
+    margin-bottom: 1.5rem;
+}
+
+.botao{
+    display: inline-block;
+    background-color: var(--cor);
+    color: #192000;
+    border: 0;
+    border-radius: 12px;
+    padding: 0.85rem 1.6rem;
+    font-family: "Sora", system-ui ,sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    
+}
+
+.botao:hover{
+    transform: translateY(-3px);
+    box-shadow: 0px 12px 30px rgba(255, 180, 50, 0.40);
+}
+
+.palco{
+    justify-self: center;
+    width: min(100%, 430px);
+    aspect-ratio: 1;
+    will-change: transform;
+}
+
+.quadrado{
+    /* muitas coisas aqui ainda vou "deixar pronto mais para frente"
+    então estou colocando até esse comentário para eu lembrar de fazer as alterações mais para frente */
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--borda);
+    border-radius: 26px;
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+    background: linear-gradient(140deg, #27334d, #111726);
+    box-shadow: 0 30px 60px #00b, 0 0 45px rga(255, 180, 80, 0.22);
+    animation: flutuar 6s ease-in-out infinite;
+    color: var(--texto);
+}
+
+.quadrado img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: scale 0.5s;
+}
+
+.quadrado:hover img{
+    scale: 1.08;
+}
+
+.quadrado.video::after{
+    content: "▶︎";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    color: #191000;
+    display: grid;
+    place-items: center;
+    font-size: 1.6rem;
+}
+
+
+@keyframes flutuar{
+    50%{
+        translate: 0 -16px;
+    }
+}
+
+.invter .card{
+    order: 2;
+}
+
+
+#sobre{
+    grid-template-columns: minmax(0, 640px);
+    justify-content: center;
+}
+
+footer{
+    position: relative;
+    z-index: 2;
+    background: #e9edf5;
+    olor: #131826;
+    padding: 3.5rem max(3rem, calc(50% - 540px)) 1.5rem;
+    border-radius: 36px 36px 0 0;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 2.5rem;
+}
+
+footer strong{
+    font-size: 1.8rem;
+}
+
+footer p{
+    max-width: 34ch;
+    color: #4a5570;
+    margin-top: 0.5rem;
+}
+
+footer h3{
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+footer nav{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+}
+
+footer{
+    text-decoration: none;
+    color: #4a5470;
+    overflow-wrap: anywh;
+
+}
+
+footer a:hover{
+    color: #132030;
+    text-decoration: underline;
+}
+
+footer small{
+    grid-column: 1 / -1;
+    border-top: 1px solid #13142530;
+    color: #4a6070;
+}
