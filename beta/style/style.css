@@ -27,6 +27,145 @@ body{
     overflow-x: hidden;
 }
 
+/* Aqui é meu container principal da seção home */
+#home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: none;
+    /* Só para manuteção posteriores aqui está para eu remover o limite máximo de largura */
+}
+
+#home .card{
+    width: min(100%, 1150);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    padding: 3rem;
+}
+
+#home h1{
+    font-size: clamp(2rem, 3.5vwm, 3rem);
+    /* Tamanho básico responsivo */
+}
+
+.foto{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    /* deixar naquele estilo arredondado */
+    object-fit: cover;
+    /* preencher sem distorcer a imagem */
+    border: 3px solid var(--borda);
+    margin-bottom: 1rem;
+}
+
+.etiqueta{
+    display: block; /* Oculpar a linha inteira */
+    color: var(--cor);
+    font-size: 0.75rem;
+    font-weight: bolder;
+    text-transform: uppercase;
+    letter-spacing: 0.15rem;
+    margin-bottom: 0.8rem;
+}
+
+.linha-tempo{
+    list-style: none;
+    border-left: 2px solid var(--borda);
+    margin: 0 0 1rem 7px;
+}
+
+.linha-tempo li{
+    position: relative;
+    padding: 0 0 1rem 1.4rem;
+    counter-reset: var(--suave);
+}
+
+.linha-tempo li::before{
+    content: "";
+    position: absolute;
+    left: -7px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    /* possiveis alterações no futuro */
+    background-color: rgb(8, 195, 27);
+}
+
+.linha-tempo small, .linha-tempo strong{
+    display: block;
+    /* forçar cada um ficar em uma linha */
+}
+
+.linha-tempo strong{
+    color: var(--texto);
+}
+
+.habilidades{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(115px, 1fr));
+    gap: 0.8rem;
+}
+
+.habilidades div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem, 0.4rem;
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, .07);
+    font-size: 0.75rem;
+    text-align: center;
+    transition: translate 0.2s ease, border-color 0.2s ease;
+}
+
+.habilidades div:hover{
+    translate: 0 -5px;
+    border-color: var(--cor);
+    cursor: pointer;
+}
+
+/* vou consertar logo esses icones que está me atrapalhando bastante */
+.habilidades img{
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    transition: filter 0.3s ease;
+}
+
+.habilidades img:hover{
+    filter: drop-shadow(5px 5px 5px green);
+    cursor: pointer;
+}
+
+
+.redes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.2rem;
+}
+
+.redes a{
+    text-decoration: none;
+    font-size: 0.75rem;
+    padding: 0.4rem 0.9rem;
+    border: 1px solid var(--borda);
+    border-radius: 1000px;
+    color: var(--suave);
+    transition: translate 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.redes a:hover{
+    translate: 0 -3px;
+    color: var(--cor);
+    border-color: var(--cor);
+}
+
 #fundos, #fundos div, canvas{
     position: fixed;
     inset: 0;
@@ -338,3 +477,6 @@ footer small{
     border-top: 1px solid #13142530;
     color: #4a6070;
 }
+
+
+

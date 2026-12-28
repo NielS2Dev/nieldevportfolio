@@ -2,6 +2,36 @@
 
 
 @media (max-width: 900px) {
+    #home{
+        padding: 5rem 1rem 2rem;
+    }
+
+    #home .card{
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+        padding: 1.4rem;
+    }
+
+    #home h1{
+        font-size: 1.8rem;
+    }
+
+    .habilidades{
+        grid-template-columns: repeat(3, minmax0, 1fr);
+        gap: 0.5rem;
+    }
+
+    .habilidades div{
+        padding: 0.7rem 0.2rem;
+        font-size: 0.65rem;
+    }
+
+    .habilidades img{
+        width: 34px;
+        height: 34px;
+    }
+
+
     #lateral{
         display: none;
     }
@@ -26,4 +56,6 @@
         gap: 1.8rem;
         padding: 2.5rem 1.5rem 1.5rem;
     }
+
+
 }
