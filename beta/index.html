@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="PT-BR">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,13 +8,18 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style/style.css">
-    <link rel="stylesheet" href="style/mobile.css" media="(max-width: 900px)">
+    <link rel="stylesheet" href="style/mobile.css">
 </head>
 <body>
     <div id="progresso"></div>
+    <div id="fundos"></div>
+    <canvas id="particulas"></canvas>
 
-    <header><a href="#home">Home</a> <a href="#projeto1">Projetos</a> <a href="#Sobre">Sobre</a></header>
 
+    <!-- aqui é meu cabecalho fixo, possivelmente pode ser que eu queira alterar mais para frente.... -->
+    <header><a href="#home">Home</a> <a href="#projeto1">Projetos</a> <a href="#sobre">Sobre</a></header>
+
+    <nav id="lateral">Seções</nav>
     <main>
         <section class="cena" id="home" data-nome="Home" data-fundo="imagens/foto.png">
             <div class="card">
@@ -99,5 +104,7 @@
             <a href="#Email">Email</a>
         </nav>
     </footer>
+
+    <script src="script/script.js"></script>
 </body>
 </html>

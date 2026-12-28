@@ -27,6 +27,77 @@ body{
     overflow-x: hidden;
 }
 
+#fundos, #fundos div, canvas{
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+}
+
+#fundos div{
+    inset: -12% 0;
+    background-size: cover; /* Aqui sobra para o parralax */
+    background-position: center;
+    opacity: 0;         /* Aqui o JS é quem mostra... */
+    will-change: opacity, transform; 
+}
+
+#fundos::after{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(9, 12, 19, 0.45), rgba(9, 12, 19, 0.92));
+    z-index: 1;
+}
+
+#lateral{
+    position: fixed;
+    left: 1.4rem;
+    top: 50%;
+    translate: 0 -50%;
+    z-index: 15;
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+/* vou ter que ver mais tarde quando eu por as tag a dentro do meu index html */
+#lateral a{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    border-left: 2px solid var(--borda);
+    text-decoration: none;
+    font-size: 0.7rem;
+    height: 46px;
+}
+
+
+/* vou por uma "regra" para esconder os nomes acho que seria interessante */
+#lateral span{
+    opacity: 0;
+    translate: -8px 0;
+    transition: 0.25s ease;
+    background: var(--vidro);
+    padding: 0.15rem 0.6rem;
+    border-radius: 6px;
+}
+
+
+/* 
+TAG ID E CLASS IMPORTANTES PARA EU ME LEMBRAR PARA EU FAZER ASSIM NO MEU INDEX POIS JÁ VOU DEIXAR CONFIGURANDO DIRETO NO MEU CSS BASEADO EM PROJETOS ANTIGOS MEUS  */
+
+#lateral a:hover span, #lateral a.ativo span{
+    opacity: 1;
+    translate: 0;
+}
+
+#lateral a.ativo{
+    border-color: var(--cor);
+    border-left-width: 4px;
+    color: var(--cor);
+}
+
 a{
     /* Vou por inherit aqui apenas para herdar a cor do texto */
     color: inherit;
@@ -220,7 +291,7 @@ footer{
     position: relative;
     z-index: 2;
     background: #e9edf5;
-    olor: #131826;
+    color: #131826;
     padding: 3.5rem max(3rem, calc(50% - 540px)) 1.5rem;
     border-radius: 36px 36px 0 0;
     display: grid;

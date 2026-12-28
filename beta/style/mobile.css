@@ -1,0 +1,29 @@
+/* Aqui vou fazer minha media query */
+
+
+@media (max-width: 900px) {
+    #lateral{
+        display: none;
+    }
+
+    .cena{
+        grid-template-columns: 1fr;
+        gap: 1.8rem;
+        padding: 5rem 1.25rem 3rem;
+    }
+
+    .palco{
+        width: min(78vw, 360px);
+        order: -1;
+    }
+
+    .card{
+        padding: 1.6rem;
+    }
+
+    footer{
+        grid-template-columns: 1fr;
+        gap: 1.8rem;
+        padding: 2.5rem 1.5rem 1.5rem;
+    }
+}
