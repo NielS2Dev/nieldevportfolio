@@ -37,16 +37,20 @@ body{
 }
 
 #home .card{
-    width: min(100%, 1150);
+    width: min(100%, 1000px);
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 4rem;
-    padding: 3rem;
+    gap: 2.5rem;
+    padding: 2rem;
 }
 
 #home h1{
-    font-size: clamp(2rem, 3.5vwm, 3rem);
-    /* Tamanho básico responsivo */
+    font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+    line-height: 50px;
+}
+
+#home p{
+    font-size: 0.9rem;
 }
 
 .foto{
@@ -311,7 +315,7 @@ main{
 
 .card{
     background: var(--vidro);
-    backdrop-filter: blur(16px);
+    backdrop-filter: blur(1px);
     border: 1px solid var(--borda);
     border-radius: 24px;
     padding: 2.6rem;
@@ -339,6 +343,49 @@ h2{
     margin-bottom: 1.5rem;
 }
 
+.tecnologias{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin-bottom: 1.5rem;
+
+}
+
+.tecnologias li{
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 6px;
+
+    /* fundo das tecnologias, alterar possivelmente mais tarde */
+    background-color: rgba(255, 255, 255, 0.05); 
+    border: 1px solid rgba(225, 255, 255, 0.1);
+    font-family: monospace;
+    font-weight: bolder;
+    font-size: 1rem;
+    color: #e2e8f0;
+    transition: background-color 0.3s, transform 0.25s, border-color 0.2s;
+}
+
+.tecnologias li:hover{
+    background-color: rgba(225, 180, 84, 0.12);
+    border-color: rgba(225, 180, 84, 0.45);
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+
+.tecnologias li::before{
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 2px;
+    background-color: var(--cor);
+}
+
+
+
 .botao{
     display: inline-block;
     background-color: var(--cor);
@@ -364,6 +411,32 @@ h2{
     width: min(100%, 430px);
     aspect-ratio: 1;
     will-change: transform;
+}
+
+.palco.video-incorporado{
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+
+.video-incorporado iframe{
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px #000b;
+    transition: transform 0.20s ease;
+}
+
+
+.video-incorporado iframe:hover{
+    transform: scale(1.03);
+    filter: drop-shadow(3px 3px 3px rgb(109, 8, 211));
+}
+
+
+.inveter .card{
+    order: 2;
 }
 
 .quadrado{
@@ -416,7 +489,7 @@ h2{
     }
 }
 
-.invter .card{
+.inverter .card{
     order: 2;
 }
 

@@ -3,249 +3,155 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Niel Portfólio</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" href="icon/favicon.ico" type="image/x-icon">
+    <title>Portfolio Niel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/mobile.css">
 </head>
 <body>
-    <div id="aviso">
-        <strong>🚧 SITE EM CONSTRUÇÃO 🚧</strong>
-        <span>Meu portfólio ainda está em desenvolvimento. Novos projetos e melhorias chegando em breve!</span>
-    </div>
-    <header id="cabecalho">
-        <a href="#inicio" class="logo">🎮 Meu <span>Portfólio</span></a>
+    <div id="progresso"></div>
+    <div id="fundos"></div>
+    <canvas id="particulas"></canvas>
 
-        <nav id="menu">
-            <a href="#inicio" class="meu-link ativo">🏠 Home</a>
-            <a href="#mais-projetos" class="meu-link">📁 Projetos</a>
-            <a href="#sobre" class="meu-link">👤 Sobre</a>
-            <a href="#contato" class="meu-link">✉️ Contato</a>
-        </nav>
+    <!-- aqui é meu cabecalho fixo, possivelmente pode ser que eu queira alterar mais para frente.... -->
+    <header><a href="#home">Home</a> <a href="#projeto1">Projetos</a> <a href="#sobre">Sobre</a></header>
 
-        <div id="tema">
-            <span>☀️</span>
-            <div class="tema-chave">
-                <div class="tema-bolinha"></div>
-            </div>
-        </div>
-    </header>
+    <nav id="lateral">Seções</nav>
+    <main>
+        <section class="cena" id="home" data-nome="Home" data-fundo="imagens/firefly-honkai-star-5120x2880-26937.jpg">
+            <div class="card">
+                <div class="coluna">
+                    <img class="foto" src="imagens/fotozinha 5.png" alt="Foto de Niel ou seja Antoniel">
+                    <span class="etiqueta"> Quem sou eu ?</span>
+                    <h1>Antoniel da Silva Alves</h1>
+                    <p>Sou estudante de Ciência da Computação pela UERN, e com formação em Eletrotécnica pelo IFRN. Desenvolvo projetos com HTML, CSS, JavaScript, Java, Python, C e estou em à procura de um estágio na área</p>
 
+                    <ul class="linha-tempo">
+                        <li> <small>2021 - 2023</small><strong>Eletrotécnica</strong>IFRN</li>
+                        <li> <small>2025 - 2029</small><strong>Ciências da Computação</strong>UERN</li>
+                    </ul>
 
-    <div id="fundo">
-        <video autoplay muted loop playsinline>
-            <source src="./imagens/videoleve.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <main id="conteudo">
-        
-        <section id="inicio">
-
-            <div id="perfil">
-                <div class="foto-moldura">
-                    <img src="./imagens/antoniel (1).jpeg" alt="Foto do Antoniel da Silva" class="foto">
+                    <a href="#projeto1" class="botao">Ver Projetos</a>
+                    <div class="redes">
+                        <a href="https://www.linkedin.com/in/antonieldasilva2026/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://github.com/niels2dev" target="_blank" rel="noopener" >Github</a>
+                        <a href="antonielsilva2026@outlok.com">E-mail</a>
+                        <a href="https://www.instagram.com/niels2dev" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.youtube.com/@NielS2l" target="_blank" rel="noopener">Youtube</a>
+                        <!-- fazer correção do número de telefone depois -->
+                        <a href="https://wa.me/123456" target="_blank" rel="noopener">Whatsapp</a>
+                    </div>
                 </div>
 
-                <div class="perfil-texto">
-                    <p class="ola">Olá, eu sou</p>
-                    <h1 class="nome">Antoniel <span>Silva</span> <span class="codigo">&lt;/&gt</span> </h1>
-                    <p class="cargo">Desenvolvedor em Formação | Apaixonado por Tecnologia</p>
-                    <p class="descricao">
-                        Sou um estudante de Ciências da computação, com interesse em conseguir oportunidades na área, no entanto ainda estou no processo constante de estudos e esforços diário.
-                    </p>
-
-                    <!-- Ainda vou por o icon do github aqui -->
-                    <!-- Salvando meu link do LinkeIN
-                    https://www.linkedin.com/in/antonieldasilva2026/ -->
-                    <div class="redes">
-                        <a href="mailto:antonielsilva2026@outlook.com.br" class="botao-rede">✉️ Email</a>
-                        <a href="https://github.com/NielS2Dev" class="botao-rede">💻 Github</a>
-                        <a href="https://www.instagram.com/niels2dev" class="botao-rede" target="_blank">📷 Intagram</a>
-                        <a href="https://www.linkedin.com/in/antonieldasilva2026/" class="botao-rede" target="_blank">💼 LinkeIN</a>
-                        <a href="https://www.youtube.com/@NielS2l" class="botao-rede" target="_blank">▶️ YouTube</a>
+                <div class="coluna">
+                    <span class="etiqueta">Conhecimentos</span>
+                    <div class="habilidades">
+                        <div><img src="icon/html.webp" alt="">HTML</div>
+                        <div><img src="icon/css.webp" alt="">CSS</div>
+                        <div><img src="icon/javascript.webp" alt="">JavaScript</div>
+                        <div><img src="icon/python.webp" alt="">Python</div>
+                        <div><img src="icon/framework.png" alt="">framework</div>
+                        <div><img src="icon/api.png" alt="">API</div>
+                        <div><img src="icon/scenerbuild.png" alt="">ScenerBuilder</div>
                     </div>
                 </div>
             </div>
-            
-            <div id="video-apresentacao">
-                <p class="video-topo">Vídeo de Apresentação</p>
-
-                <iframe class="video" src="https://www.youtube.com/embed/iZ5f0bntavY?si=g-mgY68iql4yV_uU&amp;start=8329" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
-
         </section>
 
-        <div id="inferior">
+        <section class="cena projeto inverter" id="projeto1" data-nome="Vídeo" data-fundo="imagens/fotozinha 3.png">
+            <div class="card">
+                <span class="etiqueta">Projeto 1</span>
+                <h2>Construindo este portfólio</h2>
+                <p>Neste meu vídeo eu estou mostrando o desenvolvimento desde meu pŕoprio portóflio: a estrutura em HTML, CSS e JavaScript</p>
 
-            <aside id="formacoes">
-                <h2 class="bloco-titulo">🎓 Minhas formações</h2>
+                <!-- Aqui eu vou por o link do meu vídeo do youtube que estou codando -->
+                <a class="botao" href="projeto1.html">Assistir</a>
+            </div>
+            <div class="palco video-incorporado">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/h2VEmXDT6JM?si=ZKD_PMhgvLvdcNk5&amp;start=256" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
 
-                <ul class="lista-formacoes">
-                    <li class="formacao">
-                        <Strong>Técnico em Eletrotécnica 2021-2023</Strong>
-                        <span>IFRN - Instituto Federal do Rio Grande do Norte</span>
-                    </li>
+        <section class="cena projeto" id="projeto2" data-nome="Projeto 2" data-fundo="imagens/fotozinha.png">
+            <!-- <div class="card">
+                <h2>Segundo Projeto</h2>
+                <p>Vou por uma descrição ainda</p>
+                <a class="botao" href="projeto2.html">Ver o Projeto</a>
+            </div> -->
 
-                    <li class="formacao">
-                        <strong>Ciência da Computação (2025-2029) </strong>
-                        <span>UERN - Universidade do Estado do Rio Grande do Norte</span>
-                    </li>
+            <div class="card">
+                <span class="etiqueta">Projeto 2</span>
+                <h2>AntonielJavaGame</h2>
+                <p>Projeto de cadastro em Java com banco de Dados</p>
+                <ul class="tecnologias">
+                    <li>Java</li>
+                    <li>JavaFX</li>
+                    <li>Scener Builder</li>
+                    <li>SQL</li>
                 </ul>
-            </aside>
-
-        <section id="projetos">
-
-            <div class="projetos-topo">
-                <h2 class="bloco-titulo">📚 O que estou estudando</h2>
+                <!-- ainda vou por o link do meu projeto -->
+                <a href="" class="botao">Ver o Projeto</a>
             </div>
-
-            <div class="lista-techs">
-
-                <article class="card-tech">
-                    <img src="./icon/html.webp" alt="" class="tech-icone">
-                    <h3 class="tech-nome">HTML</h3>
-                </article>
-
-                <article class="card-tech">
-                    <img src="./icon/css.webp" alt="" class="tech-icone">
-                    <h3 class="tech-nome">CSS</h3>
-                </article>
-
-                <article class="card-tech">
-                    <img src="./icon/java.webp" alt="" class="tech-icone">
-                    <h3 class="tech-nome">Java</h3>
-                </article>
-
-                <article class="card-tech">
-                    <img src="./icon/javascript.webp" alt="" class="tech-icone">
-                    <h3 class="tech-nome">JavaScript</h3>
-                </article>
-
-                <article class="card-tech">
-                    <img src="./icon/python.webp" alt="" class="tech-icone">
-                    <h3 class="tech-nome">Python</h3>
-                </article>
-
-                <article class="card-tech">
-                    <img src="./icon/api.png" alt="" class="tech-icone">
-                    <h3 class="tech-nome">API</h3>
-                </article>
-
-                <article class="card-tech">
-                    <img src="./icon/framework.png" alt="" class="tech-icone">
-                    <h3 class="tech-nome">Framework</h3>
-                </article>
-
-                <article class="card-tech">
-                    <img src="./icon/scenerbuild.png" alt="" class="tech-icone">
-                    <h3 class="tech-nome">Scene Builder</h3>
-                </article>
-
+            <div class="palco">
+                <a class="quadrado" href="projeto2.html" aria-label="Ver o segundo projeto">
+                    <img src="imagens/firefly-honkai-star-5120x2880-26937.jpg" alt="">
+                </a>
             </div>
         </section>
-        </div>
 
-
-            <section id="mais-projetos">
-                <div class="projetos-topo">
-                    <h2 class="bloco-titulo">📁 Meus Projetos</h2>
-                </div>
-
-                <div class="lista-projetos grade-4">
-
-                    <!-- Para eu Não me perder -->
-                    <!-- CARD 4 -->
-                    <article class="card-projeto">
-                        <img src="./imagens/desenvolvimento.jpeg" alt="" class="card-imagem">
-                        <div class="card-corpo">
-                            <h3 class="card-titulo">🚧 Em desenvolvimento</h3>
-                            <p class="card-texto">Este projeto ainda está sendo construído. Em breve vou publicar os detalhes por aqui!</p>
-                            <ul class="tags">
-                                <li>Java</li>
-                                <li>JavaFX</li>
-                                <li>Python</li>
-                                <li>Mysql</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                   <article class="card-projeto">
-                        <img src="./imagens/desenvolvimento.jpeg" alt="" class="card-imagem">
-                        <div class="card-corpo">
-                            <h3 class="card-titulo">🚧 Em desenvolvimento</h3>
-                            <p class="card-texto">Este projeto ainda está sendo construído. Em breve vou publicar os detalhes por aqui!</p>
-                            <ul class="tags">
-                                <li>Java</li>
-                                <li>JavaFX</li>
-                                <li>Python</li>
-                                <li>Mysql</li>
-                            </ul>
-                        </div>
-                    </article>
-
-
-                    <article class="card-projeto">
-                        <img src="./imagens/desenvolvimento.jpeg" alt="" class="card-imagem">
-                        <div class="card-corpo">
-                            <h3 class="card-titulo">🚧 Em desenvolvimento</h3>
-                            <p class="card-texto">Este projeto ainda está sendo construído. Em breve vou publicar os detalhes por aqui!</p>
-                            <ul class="tags">
-                                <li>Java</li>
-                                <li>JavaFX</li>
-                                <li>Python</li>
-                                <li>Mysql</li>
-                            </ul>
-                        </div>
-                    </article>
-
-
-                    <article class="card-projeto">
-                        <img src="./imagens/desenvolvimento.jpeg" alt="" class="card-imagem">
-                        <div class="card-corpo">
-                            <h3 class="card-titulo">🚧 Em desenvolvimento</h3>
-                            <p class="card-texto">Este projeto ainda está sendo construído. Em breve vou publicar os detalhes por aqui!</p>
-                            <ul class="tags">
-                                <li>Java</li>
-                                <li>JavaFX</li>
-                                <li>Python</li>
-                                <li>Mysql</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="card-projeto">
-                        <img src="./imagens/desenvolvimento.jpeg" alt="" class="card-imagem">
-                        <div class="card-corpo">
-                            <h3 class="card-titulo">Niel teste bloco de baixo</h3>
-                            <p class="card-texto">Aqui vai ser o texto dos meus cards de baixo estou apenas testando</p>
-                            <ul class="tags">
-                                <li>Java</li>
-                                <li>JavaFX</li>
-                                <li>Python</li>
-                                <li>Mysql</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                </div>
-            </section>
-    </main>
-    
-    <footer id="contato">
-        <div>
-            <div>
-                <Strong>🎮 Meu <span>Portfólio</span></Strong>
-                <p>Desenvolvido por Antoniel da Silva ◉ Natal-RN</p>
+        <section class="cena projeto inverter" id="projeto3" data-nome="Projeto 3" data-fundo="imagens/fundos (4).jpeg">
+            <div class="card">
+                <span class="etiqueta">Projeto 2</span>
+                <h2>Ainda em construção</h2>
+                <p>Projeto de cadastro em Java com banco de Dados</p>
+                <ul class="tecnologias">
+                    <li>Ainda vou por</li>
+                    <li>Ainda vou por</li>
+                    <li>Ainda vou por</li>
+                    <li>Ainda vou por</li>
+                </ul>
+                <!-- ainda vou por o link do meu projeto -->
+                <a href="" class="botao">Ver o Projeto</a>
             </div>
-            
-            <nav>
-                <a href="#inicio" class="meu-link ativo">🏠 Home</a>
-                <a href="https://www.instagram.com/niels2dev" class="botao-rede" target="_blank">📷 Intagram</a>
-                <a href="https://github.com/niels2dev" target="_blank">Github</a>
-                <a href="https://www.linkedin.com/in/antonieldasilva2026/" target="_blank">Linkdin</a>
-            </nav>
+            <div class="palco">
+                <a class="quadrado" href="projeto3.html" aria-label="Ver o terceiro projeto">
+                    <img src="imagens/desenvolvimento.jpeg" alt="">
+                </a>
+            </div>
+        </section>
+
+        <section class="cena" id="sobre" data-nome="Sobre" data-fundo="imagens/anime-girl-5120x2880-28640.png">
+            <div class="card">
+                <h2>Sobre mim</h2>
+                <p>Estudo ciência da computação ... adicionar mais texto depois</p>
+                <a href="#home" class="botao">Voltar ao início</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div>
+            <strong>Niel</strong>
+            <p>Estudante de ciência da computação. No processo de busca de um estágio</p>
         </div>
+
+        <nav aria-label="seções do site">
+            <h3>Navegar</h3>
+            <a href="#home">Home</a> <a href="#projeto1">Projetos</a> <a href="#sobre">Sobre</a>
+        </nav>
+        <nav arial-label="Contatos">
+            <h3>Contatos</h3>
+            <a href="https://github.com/niels2dev" target="_blank">Github</a>
+            <a href="#instagram">Instagram</a>
+            <a href="#Youtube">Youtube</a>
+            <a href="#Linkedin">Linkedln</a>
+            <a href="#Email">Email</a>
+        </nav>
     </footer>
 
+    <script src="script/script.js"></script>
 </body>
 </html>

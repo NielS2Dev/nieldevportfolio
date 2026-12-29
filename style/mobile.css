@@ -5,6 +5,11 @@
     #home{
         padding: 5rem 1rem 2rem;
     }
+    
+    #projeto1{
+        align-items: center;
+        gap: 1rem;
+    }
 
     #home .card{
         grid-template-columns: minmax(0, 1fr);
@@ -17,7 +22,7 @@
     }
 
     .habilidades{
-        grid-template-columns: repeat(3, minmax0, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 0.5rem;
     }
 
@@ -30,7 +35,6 @@
         width: 34px;
         height: 34px;
     }
-
 
     #lateral{
         display: none;
@@ -46,6 +50,7 @@
         width: min(78vw, 360px);
         order: -1;
     }
+
 
     .card{
         padding: 1.6rem;
