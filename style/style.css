@@ -62,6 +62,13 @@ body{
     /* preencher sem distorcer a imagem */
     border: 3px solid var(--borda);
     margin-bottom: 1rem;
+    transition: transform 0.2s ease, filter 0.2s;
+}
+
+.foto:hover{
+    filter: drop-shadow(2px 2px 2px rgb(9, 153, 9));
+    cursor: pointer;
+    transform: translateY(-2px);
 }
 
 .etiqueta{
